@@ -15,7 +15,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from '@dcloudio/uni-app'
+import { ref, onMounted } from 'vue'
 
 const props = withDefaults(defineProps<{
   title?: string
