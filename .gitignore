@@ -1,18 +1,62 @@
-# Build and Release Folders
+# ==============================
+#  Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+*.db
+uploads/
+
+# ==============================
+#  Node / Frontend
+# ==============================
+node_modules/
+dist/
+.vite/
+.hbuilderx/
+
+# ==============================
+#  IDE / Editor
+# ==============================
+.idea/
+.vscode/
+*.suo
+*.swp
+*.swo
+*~
+
+# ==============================
+#  OS
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+#  Build / Release
+# ==============================
 bin-debug/
 bin-release/
-[Oo]bj/
-[Bb]in/
 
-# Other files and folders
-.settings/
+# ==============================
+#  Logs
+# ==============================
+*.log
+logs/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# ==============================
+#  Docker volumes
+# ==============================
+pgdata/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# ==============================
+#  Test coverage
+# ==============================
+.coverage
+htmlcov/
+.nyc_output/

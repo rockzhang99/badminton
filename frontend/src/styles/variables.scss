@@ -1,0 +1,45 @@
+// ========================================
+// 星羽暗夜 Dark Night — 设计 Token
+// 浅色球场绿视觉系统
+// ========================================
+
+// —— 主色系 ——
+$paper:    #EAEFE8;   // 球场底纹纸张白
+$paper-2:  #FBFCF9;   // 卡片白
+$ink:      #102A22;   // 球场绿深色，近黑
+$court:    #1B6E54;   // 球场绿
+$court-soft: #6FA890; // 淡化界线
+$signal:   #FF5A33;   // 记分牌珊瑚
+$signal-ink: #C23A18;
+
+// —— 关联色 ——
+$free:     #D7E7DB;   // 可订绿
+$booked:   #E3DED2;   // 已订灰
+$warn-bg:  #FCEBD9;
+$warn-ink: #9A5A12;
+$crit-bg:  #FBDED5;
+$crit-ink: #B23217;
+$ok-bg:    #D7E7DB;
+$ok-ink:   #1B6E54;
+
+// —— 分割线 ——
+$line:       rgba(16,42,34,.14);
+$line-strong: rgba(16,42,34,.28);
+
+// —— 字体 ——
+$font-mono:  'JetBrains Mono', ui-monospace, monospace;
+$font-disp:  'Archivo Expanded', 'Archivo', sans-serif;
+$font-body:  'Inter', 'Noto Sans SC', system-ui, sans-serif;
+
+// —— 圆角 ——
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 14px;
+$radius-xl: 18px;
+
+// —— 阴影 ——
+$shadow-card: 0 2px 12px rgba(16,42,34,.08);
+$shadow-pop: 0 8px 30px rgba(16,42,34,.16);
+
+// —— 尺寸 ——
+$max-w: 1080px;

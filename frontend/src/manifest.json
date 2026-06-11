@@ -1,0 +1,31 @@
+{
+  "name": "星羽暗夜",
+  "appid": "__UNI__DARKNIGHT",
+  "description": "星羽暗夜 Dark Night — 羽毛球场地预订",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "wx_your_app_id",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true,
+      "minifyWXSS": true,
+      "minifyWXML": true
+    },
+    "requiredPrivateInfos": ["chooseLocation", "getLocation"],
+    "permission": {
+      "scope.userLocation": {
+        "desc": "用于获取您附近的球馆信息"
+      }
+    }
+  },
+  "h5": {
+    "title": "星羽暗夜 · Dark Night",
+    "router": {
+      "mode": "hash"
+    }
+  }
+}
