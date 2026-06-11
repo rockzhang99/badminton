@@ -46,7 +46,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from '@dcloudio/uni-app'
+import { ref } from 'vue'
 import { sendPhoneCode, phoneCodeLogin, wxLogin as apiWxLogin } from '@/api/endpoints'
 import { useUserStore } from '@/stores/user'
 

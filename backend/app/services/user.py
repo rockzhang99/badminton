@@ -48,7 +48,7 @@ async def update_user_info(db: AsyncSession, user: User, data: dict) -> User:
 
 
 def make_login_response(user: User) -> dict:
-    token = create_access_token({"sub": user.id, "ouid": user.ouid})
+    token = create_access_token({"sub": str(user.id), "ouid": user.ouid})
     return {
         "token": token,
         "user": UserOut.model_validate(user).model_dump(),

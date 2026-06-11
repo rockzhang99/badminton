@@ -43,7 +43,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from '@dcloudio/uni-app'
+import { ref, onMounted } from 'vue'
 import { getOrderList, cancelOrder as apiCancel } from '@/api/endpoints'
 import { getOrderStatusLabel, getOrderStatusColor } from '@/utils'
 import EmptyState from '@/components/EmptyState.vue'

@@ -59,7 +59,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from '@dcloudio/uni-app'
+import { ref, onMounted } from 'vue'
 import { useBookingStore } from '@/stores/booking'
 import { useShopStore } from '@/stores/shop'
 import { useUserStore } from '@/stores/user'

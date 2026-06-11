@@ -49,7 +49,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from '@dcloudio/uni-app'
+import { ref, onMounted } from 'vue'
 import { getOrderDetail, cancelOrder as apiCancel } from '@/api/endpoints'
 import { getOrderStatusLabel } from '@/utils'
 
