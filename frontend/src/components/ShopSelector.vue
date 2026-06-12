@@ -1,7 +1,7 @@
 <template>
   <view class="shop-selector">
     <view class="current-shop" @click="showPicker = true">
-      <text class="shop-name">{{ currentShop?.name || '选择球馆' }}</text>
+      <text class="shop-name">选择门店</text>
       <text class="arrow">▾</text>
     </view>
     <u-popup
@@ -35,9 +35,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from 'vue'
-import { useShopStore, type ShopItem } from '@/stores/shop'
-import { useUserStore } from '@/stores/user'
+import { ref, computed, onMounted } from 'vue'
+import { useShopStore } from '@/stores/shop'
 
 const emit = defineEmits<{
   change: [shopId: number]
@@ -45,16 +44,16 @@ const emit = defineEmits<{
 
 const shopStore = useShopStore()
 const showPicker = ref(false)
-const currentShop = ref<ShopItem | null>(null)
+
+const shops = computed(() => shopStore.shops)
+const currentShop = computed(() => shopStore.currentShop)
 
 onMounted(async () => {
   await shopStore.fetchShops()
-  currentShop.value = shopStore.currentShop
 })
 
-function onSelect(shop: ShopItem) {
+function onSelect(shop: any) {
   shopStore.selectShop(shop.id)
-  currentShop.value = shop
   showPicker.value = false
   emit('change', shop.id)
 }
@@ -76,6 +75,7 @@ function onSelect(shop: ShopItem) {
   font-weight: 700;
   color: #fff;
   letter-spacing: .03em;
+  white-space: nowrap;
 }
 .arrow {
   font-size: 12px;

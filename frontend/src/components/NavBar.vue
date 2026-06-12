@@ -73,7 +73,7 @@ function goBack() {
   letter-spacing: .04em;
 }
 .navbar-right {
-  width: 40px;
+  min-width: 40px;
   flex-shrink: 0;
   display: flex;
   justify-content: flex-end;

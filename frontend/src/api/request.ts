@@ -42,15 +42,20 @@ export interface ApiResponse<T = any> {
 }
 
 export function request<T = any>(options: RequestOptions): Promise<ApiResponse<T>> {
-  const { url, method = 'POST', data = {}, showLoad = true, formData = false } = options
+  const { url, method = 'POST', data = {}, showLoad = true, formData = false, header: customHeader } = options
 
   if (showLoad) showLoading()
 
   const userStore = useUserStore()
   const header: Record<string, string> = {}
 
-  // JWT token 注入
-  if (userStore.token) {
+  // 先合并调用方传入的自定义 header（优先级最高）
+  if (customHeader) {
+    Object.assign(header, customHeader)
+  }
+
+  // JWT token 注入（仅当调用方未手动传 Authorization 时）
+  if (!header['Authorization'] && userStore.token) {
     header['Authorization'] = `Bearer ${userStore.token}`
   }
 
